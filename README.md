@@ -1,4 +1,4 @@
-# Vonatjegy rendelés űrlapja
+# Vonatjegy bérlet űrlapja
 ## ár számítás
 ## funkciók:
 - név
